@@ -3,6 +3,8 @@
 C++17 TCP socket IPC library.
 
 Broker-based broadcast bus with length-prefixed framing. Bytes in, bytes out.
+
+**Author:** Are Bjørby <are.bjorby@langsyn.org>
 No routing, parsing, or protocol logic.
 
 ## Build
